@@ -99,7 +99,7 @@ Video/        Ravza-Saygili-Gameplay.mp4
 - **What I changed after the test:** I moved the feather and clock icons away from their numbers so the HUD reads more clearly. I kept the music, because it supports the mood the tester described.
 
 ## 10. AI Use
-- **Claude (Anthropic):** planning the project; writing C# scripts; generating the placeholder UI/game art (the placeholder UI was later changed by the ones I made),the background image in the game and on the main menu, the wireframe drafts and helping write this README.
+- **Claude (Anthropic):** planning the project; writing C# scripts; generating the placeholder UI/game art,the background image in the game and on the main menu, the wireframe drafts and helping write this README.
 - **GitHub Copilot (VS Code):** once made unrequested changes to a script; they were reverted and are not part of the project.
 
 ## 11. Credits & Licences
