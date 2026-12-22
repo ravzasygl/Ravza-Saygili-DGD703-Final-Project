@@ -39,6 +39,7 @@ public class ButtonPunch : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
 
     public void Punch()
     {
+        AudioManager.Play(AudioManager.Sfx.Click, 0.8f);
         transform.DOKill();
         transform.localScale = baseScale * (isHovered ? hoverScale : 1f);
         transform.DOPunchScale(Vector3.one * punchStrength, punchDuration, vibrato, 0.8f)
