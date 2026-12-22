@@ -23,7 +23,7 @@ public class ResultPanel : MonoBehaviour
         gameObject.SetActive(true);
 
         titleText.text = won ? "YOU WIN" : "GAME OVER";
-        subtitleText.text = won ? "The ravens have their feathers back." : "The forest keeps its secrets... for now.";
+        subtitleText.text = won ? "The raven has found its way home." : "The forest keeps its secrets... for now.";
         feathersText.text = $"Feathers   {feathers} / {totalFeathers}";
         levelText.text = won ? "All levels cleared" : $"Reached level {reachedLevel}";
         scoreText.text = "SCORE   0";
