@@ -40,7 +40,7 @@ When all feathers are found, the old gate at the end of the level opens. Clear a
 ## 5. Style Guide
 | | |
 |---|---|
-| Font(s) | **Cinzel** (titles, buttons), **Lato** (body text, HUD numbers) |
+| Font(s) | **Mystery Quest** (titles, buttons — curly, spooky-playful letters), **Spectral** (body text, settings labels, HUD numbers) |
 | Colours | `#0A0D1C` night (background), `#241A3A` plum (panels, buttons), `#4D3373` dusk (hover, highlights), `#A89FC0` lilac (outlines, secondary text), `#E8E2D0` bone (main text, icons) |
 | Button style | Rounded, 9-sliced, dark plum fill with a thin lilac outline and small diamond details; lighter dusk colour on hover; punches when clicked |
 | Reference resolution | 1920 × 1080, Scale With Screen Size, Match 0.5 |
@@ -63,28 +63,33 @@ Video/        Ravza-Saygili-Gameplay.mp4
 ## 7. Screen List
 | # | Screen | What's on it | Goes to | Status |
 |---|---|---|---|---|
-| 1 | Splash | Raven logo, game title, loading bar | Main Menu (auto) | Planned |
-| 2 | Main Menu | Title, subtitle, Play, Settings, Quit | Game Play, Settings | In Unity |
-| 3 | Settings | Volume slider, music toggle, quality dropdown, Back | Main Menu / Pause | Planned |
-| 4 | Game Play | Feather counter, timer, lives, level number, Pause button | Pause, Game Over / Win | Planned |
-| 5 | Pause | Resume, Settings, Main Menu | Game Play, Settings, Main Menu | Planned |
-| 6 | Game Over / Win | Result, feathers, score, Restart, Main Menu | Game Play, Main Menu | Planned |
+| 1 | Splash | Raven logo, game title, loading bar | Main Menu (auto) | Done |
+| 2 | Main Menu | Title, subtitle, Play, Settings, Quit | Game Play, Settings | Done |
+| 3 | Settings | Volume slider, music toggle, quality dropdown, Back | Main Menu / Pause | Done |
+| 4 | Game Play | Feather counter, timer, lives, level number, Pause button | Pause, Game Over / Win | Done |
+| 5 | Pause | Resume, Settings, Main Menu | Game Play, Settings, Main Menu | Done |
+| 6 | Game Over / Win | Result, feathers, score, Restart, Main Menu | Game Play, Main Menu | Done |
 
 **Status:** Planned / Wireframed / In Unity / Done
 
 ## 8. Juice List
 | # | Where | Effect | Trigger | DOTween | Status |
 |---|---|---|---|---|---|
-| 1 | All buttons | Punch scale | Click | DOPunchScale | Planned |
-| 2 | Main Menu title | Slow breathing | Always (loop) | DOScale + Yoyo | Planned |
-| 3 | Splash logo | Scale up + fade in | Scene start | DOScale, DOFade | Planned |
-| 4 | Splash loading bar | Fill, then punch | Scene start / bar full | DOFillAmount, DOPunchScale | Planned |
-| 5 | Settings panel | Pop + fade in, faster close | Open / Back | DOScale, DOFade | Planned |
-| 6 | Feather counter | Pop | Feather collected | DOPunchScale | Planned |
-| 7 | Timer | Shake + colour change | Last 10 seconds | DOShakePosition, DOColor | Planned |
-| 8 | Life icons | Shake + fade out | Life lost | DOShakeRotation, DOFade | Planned |
-| 9 | Game Over / Win panel | Scale in + fade | Game ends | DOScale, DOFade | Planned |
-| 10 | Scene changes | Fade to black | Changing scenes | DOFade | Planned |
+| 1 | All buttons | Punch scale | Click | DOPunchScale | Done |
+| 2 | Main Menu title | Slow breathing | Always (loop) | DOScale + Yoyo | Done |
+| 3 | Splash logo | Scale up + fade in | Scene start | DOScale, DOFade | Done |
+| 4 | Splash loading bar | Fill, then punch | Scene start / bar full | DOFillAmount, DOPunchScale | Done |
+| 5 | Settings panel | Pop + fade in, faster close | Open / Back | DOScale, DOFade | Done |
+| 6 | Feather counter | Pop | Feather collected | DOPunchScale | Done |
+| 7 | Timer | Shake + colour change | Last 10 seconds | DOShakePosition, DOColor | Done |
+| 8 | Life icons | Shake + fade out | Life lost | DOShakeRotation, DOFade | Done |
+| 9 | Game Over / Win panel | Scale in + fade | Game ends | DOScale, DOFade | Done |
+| 10 | Scene changes | Fade to black | Changing scenes | DOFade | Done |
+| 11 | Feathers (world) | Float + rotate, pop on pickup | Always / collected | DOMoveY, DORotate, DOScale, DOFade | Done |
+| 12 | Player | Squash & stretch | Jump / land | DOScale | Done |
+| 13 | Gate | Punch, then glow pulse | All feathers collected | DOPunchScale, DOScale + Yoyo | Done |
+| 14 | Banners & hints | Pop in, hold, fade out | Level start / complete, gate opens | DOFade, DOScale | Done |
+| 15 | Result score | Counts up, then punches | Result panel opens | DOTween.To, DOPunchScale | Done |
 
 ## 9. Playtest
 - Tester:
@@ -93,14 +98,15 @@ Video/        Ravza-Saygili-Gameplay.mp4
 - What I changed after the test:
 
 ## 10. AI Use
-- **Claude (Anthropic):** planning the project; writing the C# scripts (menu logic, DOTween effects, gameplay, UI flow); building the scenes and UI layouts with editor scripts; generating the main menu background and the placeholder UI art with code; helping write this README.
+- **Claude (Anthropic):** planning the project; writing all C# scripts (menu logic, DOTween effects, settings, gameplay, HUD, pause and result screens); building the scenes, prefabs and UI layouts with editor scripts; generating the main menu background, the placeholder UI/game art, the wireframe drafts and all sound effects and music with code; helping write this README.
 - **GitHub Copilot (VS Code):** once made unrequested changes to a script; they were reverted and are not part of the project.
 
 ## 11. Credits & Licences
 | Asset | Author / Source | Licence |
 |---|---|---|
-| Cinzel font | Natanael Gama – [Google Fonts](https://fonts.google.com/specimen/Cinzel) | SIL Open Font License 1.1 |
-| Lato font | Łukasz Dziedzic – [Google Fonts](https://fonts.google.com/specimen/Lato) | SIL Open Font License 1.1 |
+| Mystery Quest font | Font Diner – [Google Fonts](https://fonts.google.com/specimen/Mystery+Quest) | SIL Open Font License 1.1 |
+| Spectral font | Production Type – [Google Fonts](https://fonts.google.com/specimen/Spectral) | SIL Open Font License 1.1 |
 | DOTween | Demigiant – [dotween.demigiant.com](http://dotween.demigiant.com) | DOTween free licence |
-| TextMesh Pro / LiberationSans | Unity Technologies | Unity Companion Licence / OFL |
-| UI and game art | Ravza Saygılı (drawn in Procreate); placeholders generated with code | Own work |
+| TextMesh Pro | Unity Technologies | Unity Companion Licence |
+| UI and game art, main menu background | Generated with code (see AI Use) | Own project content |
+| Music and sound effects | Generated with code (see AI Use) | Own project content |
