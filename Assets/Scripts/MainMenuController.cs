@@ -9,7 +9,7 @@ public class MainMenuController : MonoBehaviour
 {
     [Header("Scenes")]
     [Tooltip("Name of the first gameplay scene. It must be added to File > Build Profiles > Scene List.")]
-    [SerializeField] private string gameSceneName = "Level01";
+    [SerializeField] private string gameSceneName = "Game";
 
     [Header("Panels")]
     [SerializeField] private GameObject settingsPanel;

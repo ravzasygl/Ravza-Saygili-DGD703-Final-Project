@@ -319,7 +319,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9963a84cd1d564edbaa75cf810addd3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuController
-  gameSceneName: Level01
+  gameSceneName: Game
   settingsPanel: {fileID: 498306196}
 --- !u!114 &640529345
 MonoBehaviour:
