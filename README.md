@@ -49,7 +49,7 @@ When all feathers are found, the old gate at the end of the level opens. Pass th
 ```
 Assets/
   Scenes/     Splash, MainMenu, Game
-  Scripts/    one script per class (Editor/ holds editor-only tools)
+  Scripts/    one script per class
   Art/UI/     buttons, panels, icons, backgrounds
   Art/Game/   player, platforms, spikes, gate
   Fonts/      font files and TMP font assets
