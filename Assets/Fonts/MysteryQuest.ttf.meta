@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 0c3ba646730b349a6b50b11a76af0162
+guid: ebab02a50f7b0496b949ddb88e7d4b3a
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - Almendra
+  - Mystery Quest
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0
