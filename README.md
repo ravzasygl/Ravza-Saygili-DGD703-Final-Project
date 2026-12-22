@@ -4,7 +4,7 @@
 
 **Name:** Ravza Saygılı · **Student No:** 2604040205 · **GitHub:** [ravzasygl](https://github.com/ravzasygl)
 **Unity version:** 6000.3.4f1
-**Figma board:** _link coming with the board_
+**Figma board:** [Hollowwood – UI Board](https://www.figma.com/design/q9GiJJ6GRvCYZuYZSwB2xM/Hollowwood---UI-Board?node-id=0-1&t=jAhsgvEXk2qy50Nx-1) (moodboard · style guide · screen flow · wireframes)
 **Gameplay video:** `Video/Ravza-Saygili-Gameplay.mp4`
 
 ---
