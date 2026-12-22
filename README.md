@@ -1,6 +1,6 @@
 # Hollowwood: Path of the Ravens
 
-> A small raven races through a misty, forgotten forest to gather its lost feathers and open the old gate before time runs out.
+> A small raven races through a misty, forgotten forest to gather its lost feathers and open the old gate and return to its home before time runs out.
 
 **Name:** Ravza Saygılı · **Student No:** 2604040205 · **GitHub:** [ravzasygl](https://github.com/ravzasygl)
 **Unity version:** 6000.3.4f1
@@ -12,7 +12,7 @@
 ## 1. Concept
 Hollowwood is a short 2D platformer set in a quiet, melancholic forest town where the ravens have lost their feathers.
 The player controls a small raven that jumps across branches and ruins, collecting every lost feather in the level.
-When all feathers are found, the old gate at the end of the level opens. Clear all three levels to win.
+When all feathers are found, the old gate at the end of the level opens. Pass through all three gates to help the raven return to its own world.
 
 ## 2. Core Mechanic
 - **The player:** moves left/right, jumps between platforms and collects feathers. Collecting every feather opens the gate; entering the gate finishes the level.
@@ -92,13 +92,14 @@ Video/        Ravza-Saygili-Gameplay.mp4
 | 15 | Result score | Counts up, then punches | Result panel opens | DOTween.To, DOPunchScale | Done |
 
 ## 9. Playtest
-- Tester:
-- What confused them:
-- What they liked:
-- What I changed after the test:
+- **Tester:** Fethi Saygılı (my brother). I could not attend the in-class playtest on 17 December, so the game was tested at home: he played from the Splash screen to the end while I watched and took notes without helping.
+- **What confused them:** The feather and clock icons in the HUD were too close to their numbers, so the counters were harder to read at a glance.
+- **What they liked:** The UI felt consistent with the game's concept (the dark raven forest) and clear about what to do. He found the game easy to play.
+- **Other feedback:** The background music felt a little irritating, but it fit the atmosphere of the game.
+- **What I changed after the test:** I moved the feather and clock icons away from their numbers so the HUD reads more clearly. I kept the music, because it supports the mood the tester described.
 
 ## 10. AI Use
-- **Claude (Anthropic):** planning the project; writing all C# scripts (menu logic, DOTween effects, settings, gameplay, HUD, pause and result screens); building the scenes, prefabs and UI layouts with editor scripts; generating the main menu background, the placeholder UI/game art, the wireframe drafts and all sound effects and music with code; helping write this README.
+- **Claude (Anthropic):** planning the project; writing C# scripts; generating the placeholder UI/game art (the placeholder UI was later changed by the ones I made),the background image in the game and on the main menu, the wireframe drafts and helping write this README.
 - **GitHub Copilot (VS Code):** once made unrequested changes to a script; they were reverted and are not part of the project.
 
 ## 11. Credits & Licences
@@ -108,5 +109,4 @@ Video/        Ravza-Saygili-Gameplay.mp4
 | Spectral font | Production Type – [Google Fonts](https://fonts.google.com/specimen/Spectral) | SIL Open Font License 1.1 |
 | DOTween | Demigiant – [dotween.demigiant.com](http://dotween.demigiant.com) | DOTween free licence |
 | TextMesh Pro | Unity Technologies | Unity Companion Licence |
-| UI and game art, main menu background | Generated with code (see AI Use) | Own project content |
-| Music and sound effects | Generated with code (see AI Use) | Own project content |
+
